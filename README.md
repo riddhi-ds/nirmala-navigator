@@ -1,5 +1,5 @@
 # Nirmala Navigator
-An AI-powered assistant, developed at Nirmala Memorial Foundation College of Commerce and Science, that answers questions about the AICTE Model Curriculum for B.Tech Artificial Intelligence and Data Science.
+An AI-powered assistant, developed by a BSc Data Science student at Nirmala Memorial Foundation College of Commerce and Science, that answers questions about the AICTE Model Curriculum for B.Tech Artificial Intelligence and Data Science.
 
 ## How it works
 - document.pdf is split into chunks and stored in a FAISS vector database
