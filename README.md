@@ -1,6 +1,6 @@
 # Nirmala Navigator
 
-An AI-powered assistant that answers questions about Nirmala Niketan College using its official documents.
+An AI-powered assistant that answers questions about Nirmala Memorial Foundation College of Commerce and Science using its official documents.
 
 ## How it works
 - document.pdf is split into chunks and stored in a FAISS vector database
