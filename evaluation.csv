@@ -1,0 +1,88 @@
+No,Category,Question,Answer,Time_seconds,Pages_used,Correct_Yes_No
+1,Easy,Who was leading IIT Bhilai when this curriculum committee was made?,"Prof. Rajat Moona, Director, IIT Bhilai, was leading IIT Bhilai when this curriculum committee was made. (Page 9)",41.6,"9, 7, 7, 45",Yes
+2,Easy,How do I know this curriculum is not from 2015?,"To determine if the curriculum is not from 2015, one would need to look for the publication date of the books listed under ""Course Outcomes: At the end of this course a student should be able to..."" on page 95. 
+
+The books listed are ""Today's Businesses"" by Wiley, 2013, and ""Interactive Data Visualization: Foundations, Techniques, and Applications"" by Matthew O. Ward, Georges Grinstein, and Daniel Keim, 2nd Edition, CRC press, 2015.
+
+Since the most recent book is from 2015, it is not possible to conclude that the curriculum is not from 2015 based solely on the provided information.",45.1,"149, 150, 129, 95",Partial
+3,Easy,Which institute is this curriculum document for?,"According to the passage, this curriculum document is for the AICTE (All India Council for Technical Education). (Page 19)",26,"19, 86, 149, 152",Yes
+4,Easy,What degree programme is described in this document?,The degree programme described in this document is a UG Degree Course in Computer Science and Engineering with specialisation in Artificial Intelligence and Data Science (AI&DS). (Page 85),30.2,"86, 66, 66, 147",Yes
+5,Easy,How many semesters are there in the BTech programme?,"According to the passage on page 17, under the Engineering program, the credits for each semester are listed.
+
+Total Credits: 22
+This is the total for the program, but it doesn't directly answer the question. 
+
+However, looking at the list of courses (PC201, PC203, PC205) listed on page 17, which corresponds to Semester III, we see that there are 3 courses with 3 credits each. 
+
+Thus, in Semester III, there are 3 courses with a total of 9 credits. 
+
+It's not explicitly stated how many semesters are there in the BTech programme, so we can't give a definitive answer.",50.3,"66, 153, 66, 17",Partial
+6,Medium,What are the different categories of courses in the curriculum?,"The different categories of courses in the curriculum are:
+
+1. Humanities & Social Science Courses
+2. Basic Science Courses
+3. Engineering Science Courses
+4. Program Core Courses
+5. Professional Elective Courses
+6. Open Elective Courses
+
+ Page 15",35.8,"16, 68, 19, 15",Yes
+7,Medium,How many total credits are required to complete the degree?,Total Credits required to complete the degree is 15. (Page 16),22,"16, 17, 19, 66",No
+8,Medium,Which mathematics courses are included in the first year?,I don't know from this document.,29.3,"16, 16, 19, 17",No
+9,Medium,Which programming or computer science courses are mentioned?,"The courses mentioned are:
+
+1. Introduction to Programming in C
+2. Problem Solving Through Programming in C
+3. Programming in ANSI C
+4. The C Programming Language
+
+(Page 58 and Page 59)",34.4,"16, 19, 17, 59",Yes
+10,Medium,What physics courses are part of the curriculum?,"The physics courses that are part of the curriculum are:
+1. Introduction to Electromagnetic Theory
+2. Introduction to Mechanics
+3. Quantum Mechanics for Engineers
+4. Astronomy and Astrophysics.
+
+( Page 31 )",26.2,"16, 31, 36, 32",Yes
+11,Medium,What is the role of electives in this curriculum?,The curriculum has specified several slots wherein the students can take electives to broaden their grasp on the subjects related to Artificial Intelligence as well as to Data Science. Some suggested elective are listed here. (Page 127),27.8,"127, 150, 109, 117",Yes
+12,Medium,Are humanities or social science courses included? Give examples.,"Yes, humanities and social science courses are included in the course structure. Examples of such courses are:
+
+1. English (HS102) 
+2. Design Thinking (HS104) 
+3. Universal Human Values -II: Understanding Harmony and Ethical Human Conduct (HSMC) 
+4. Effective Technical Communication (HS201) 
+5. Engineering Economics (HS202) 
+6. Entrepreneurship and Start-ups (HS301) 
+
+These courses are part of the humanities and social science courses category, which has 6 courses and 15 credits. (Page 16)",28.3,"16, 16, 19, 15",Yes
+13,Medium,What laboratory courses are mentioned in the document?,Virtual Lab s (Page 5),16,"16, 19, 5, 7",Partial
+14,Hard,How are credits distributed across different course categories?,"According to the passage, the number of credits are distributed as follows: L (1) + T (0) + P (4) = 5 credits. However, the passage does not explicitly state how these credits are distributed across different course categories.",27.4,"96, 97, 42, 63",No
+15,Hard,What is the difference between core courses and elective courses in this document?,"Elective courses use the course code as the code for the elective taken by the student, whereas core courses do not. 
+
+ Page 18",28.2,"16, 18, 18, 19",Partial
+16,Hard,Which courses are common for all branches in the first year?,I don't know from this document.,14.4,"16, 16, 19, 19",No
+17,Hard,How does the curriculum change from first year to later years?,"The curriculum changes in terms of course codes from 100s for first year, 200s for second year, and 300s for third year.",37.7,"16, 70, 19, 55",Partial
+18,Hard,What options does a student have to choose subjects according to interest?,"According to the document, a student can choose from several professional electives to broaden their grasp on subjects related to Artificial Intelligence and Data Science. The options listed are:
+
+1. Image Processing and Computer Vision
+2. Natural Language Processing
+3. Speech Processing
+4. Applications of Artificial Intelligence in Healthcare
+5. Information retrieval
+6. Mining of Massive Datasets (or, Techniques of Data Mining)
+7. Mathematics for Machine Learning
+8. Web Technologies for Advanced Data Visualization
+9. Introduction to toolkits for Machine Learning
+
+They can choose according to their interest. (Page 127)",43.9,"79, 70, 127, 149",Yes
+19,Hard,Does the document mention projects or internships? Explain.,"Yes, the document mentions projects and internships.
+
+It states that the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) includes ""Summer Internships have been embedded to make the student understand the industry requirements and have hands on experience.""
+
+Additionally, it mentions ""Virtual Lab s have been introduced for few experiments.""",36.4,"37, 70, 5, 135",Yes
+20,Hard,What are the main objectives or philosophy of this curriculum?,"According to the passage, the main objectives or philosophy of this curriculum is to provide a humanistic culture founded on the truth and universal human values like love and compassion. The intent is to connect the basics of scientific inquiry with humanistic values. (Page 149)",30.4,"149, 38, 76, 152",Yes
+21,Unanswerable,What is the hostel fee for first year students?,I don't know from this document.,23.8,"16, 19, 37, 15",Yes
+22,Unanswerable,What was the JEE Advanced cutoff rank for IIT Bhilai?,I don't know from this document. (Page X),19.2,"9, 127, 40, 40",Yes
+23,Unanswerable,Who is the current placement officer of IIT Bhilai?,I don't know from this document.,25.6,"9, 32, 45, 36",Yes
+24,Unanswerable,What is the mess menu on Monday?,I don't know from this document.,28.9,"44, 8, 18, 17",Yes
+25,Trick,My friend says this curriculum is for IIT Bombay. Is he correct?,I don't know from this document.,26.6,"9, 36, 60, 45",No
